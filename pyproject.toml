@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bond-curve-lab"
+version = "0.1.0"
+description = "Par-yield curve bootstrapping and fixed-income risk analytics in pure Python"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Abishek Prabakar" }]
+keywords = ["fixed-income", "bonds", "yield-curve", "duration", "convexity", "finance"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+bondlab = "bondlab.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/abishekprabakar/bond-curve-lab"
+
+[tool.setuptools]
+packages = ["bondlab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
